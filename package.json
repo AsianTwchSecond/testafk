@@ -1,0 +1,13 @@
+{
+  "name": "afkbot",
+  "version": "1.0.0",
+  "description": "Minecraft AFK Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mineflayer": "^4.26.0"
+  }
+}
